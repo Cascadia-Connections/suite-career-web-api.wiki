@@ -10,6 +10,7 @@
 ## App Overview
 
 - [Interview Prep MVP](Interview%20Prep%20MVP)
+- [Code Architecture](Code%20Architecture)
 - [Product Backlog](Product%20Backlog)
 - [App Integrations](App%20Integrations)
 - [Future Considerations](Future%20Considerations)
@@ -21,6 +22,9 @@
 - [Color](Color)
 - [App-Icon](App%20Icon)
 
-### App Architecture
+### User Testing
 
-- [Code Architecture](Code%20Architecture)
+- [Testing Information](Testing%20Information)
+- [Tester A](Tester%20A)
+- [Tester B](Tester%20B)
+- [Tester C](Tester%20C)
