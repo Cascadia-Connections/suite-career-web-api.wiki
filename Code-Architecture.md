@@ -1,0 +1,1 @@
+![SC_Code_Architecture_2x__1_](uploads/c02da694bc5d1acea971c16436825486/SC_Code_Architecture_2x__1_.png)
