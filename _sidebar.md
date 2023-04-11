@@ -22,6 +22,10 @@
 - [Color](Color)
 - [App-Icon](App%20Icon)
 
+### User Analytics App Design
+
+- Initial Mockups
+
 ### User Testing
 
 - [Testing Information](Testing%20Information)
