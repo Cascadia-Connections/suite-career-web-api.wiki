@@ -24,7 +24,7 @@
 
 ### User Analytics App Design
 
-- [Initial Mockups](/Analytics-UI-Mockups)
+- [Initial Mockups](/Cascadia-Connections/suite-career-web-api/wiki/Analytics-UI-Mockups)
 
 ### User Testing
 
