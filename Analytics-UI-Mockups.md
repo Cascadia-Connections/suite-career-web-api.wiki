@@ -1,5 +1,6 @@
 ### User Analytics Dashboard Mockup
 
+![img_3411_720](https://user-images.githubusercontent.com/70546776/231303305-3e6bc7e7-c401-4fac-9513-83024b7a21cb.jpg)
 
 
 ### User Analytics Page Mockup
