@@ -24,7 +24,7 @@
 
 ### User Analytics App Design
 
-- Initial Mockups
+- [Initial Mockups](/Analytics-UI-Mockups)
 
 ### User Testing
 
