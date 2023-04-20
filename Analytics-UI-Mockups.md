@@ -17,3 +17,7 @@
 
 <img width="750" alt="Screenshot 2023-04-18 143530" src="https://user-images.githubusercontent.com/72099022/232910679-c70f20a9-4ef2-4508-a8ae-76b3cafd6e10.png">
 
+### Sessions Mockup
+
+<img width="750" alt="Sessions Analytics UI Mockup" src="https://user-images.githubusercontent.com/70546776/233246893-32d0ac56-b5b8-4514-9732-65fcf5ac915b.png">
+
