@@ -9,7 +9,7 @@
 
 ***
 
-#### **Nav Bar**
+#### **Navigation Outline**
 
 Home -> Back to Home page
 
