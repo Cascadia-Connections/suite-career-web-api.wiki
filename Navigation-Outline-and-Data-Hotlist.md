@@ -1,5 +1,3 @@
-### Analytics App Navigation Outline and Data Hotlist
-
 #### **UI Design — Index Page**
 * Overall function <Function for filtering day, week, month, year, etc>
 * How many new users/week/day
