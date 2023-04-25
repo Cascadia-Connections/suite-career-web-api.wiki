@@ -10,9 +10,13 @@
 ***
 
 #### **Nav Bar**
+
 Home -> Back to Home page
+
 User -> Back to user page
+
 _This view will display detailed analytics on the app’s users._
+
 * Total amount of users of the app for a given day
 * Percentage of users based on employment status (unemployed, seeking employment, recently employed, long term employee, student)
 * Percentage of users based on job field
@@ -26,13 +30,18 @@ _This view will display detailed analytics on the app’s users._
 * Total amount of sessions completed
 
 Questions -> Back to question page
+
 _This view will display detailed analytics on interview question data collected from the app._
+
 * Most common keywords/phrases used
 * Number of new interview questions generated
 * Average amount of interview questions per session
 * Average amount of time spent answering each question
+
 Sessions -> Back to sessions page
+
 _This view will display detailed analytics on interview session data collected from the app._
+
 * Display the average amount of custom questions generated per session
 * Average length of interview sessions
 
