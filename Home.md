@@ -1,6 +1,4 @@
-# SuiteCareer for Android
-
-**Applicants are our focus**
+# Suite Career API and Admin App
 
 ## Project Overview
 
