@@ -1,1 +1,1 @@
-<img width="675" alt="Screen Shot 2023-06-05 at 10 36 00 PM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/a161a314-b347-45fb-ad29-abe212e3ce7d">
+<img width="631" alt="Screen Shot 2023-06-06 at 2 48 06 PM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/e844d5f2-76de-4ab3-a8c4-8b71e9d7cd33">
