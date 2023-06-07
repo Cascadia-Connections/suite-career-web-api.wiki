@@ -10,4 +10,4 @@ Suite Career is a recruitment service that prioritizes the needs of the applican
 - [User Scenarios](User%20Scenarios)
 - [Database Model](Database%20Model)
 
-Check out the [Suite Career Project here](https://gitlab.com/cascadia-college/mobas/suite-career-android/).
+Check out the [Suite Career Project on GitLab](https://gitlab.com/cascadia-college/mobas/suite-career-android/).
