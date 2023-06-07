@@ -9,3 +9,5 @@ Suite Career is a recruitment service that prioritizes the needs of the applican
 - [SWOT Diagram](SWOT%20Diagram)
 - [User Scenarios](User%20Scenarios)
 - [Database Model](Database%20Model)
+
+Check out the [Suite Career Project here](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/98dd7773-0298-4dcd-8316-62e8c100ff2c)
