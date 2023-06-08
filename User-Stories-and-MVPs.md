@@ -1,15 +1,32 @@
-## Personas
+# User Story:
+As a **product owner**, I want to see user, session, interview, and question analytics so I can better understand how to improve the app. 
 
-We came up with Stacy as our persona. She is just a person that does not have much experience and is job hunting.
+# Analytics MVP
+* View live analytics about sessions, questions, and users in one convenient app.
 
-## Pain points and user needs
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/36d0d088-ee3e-4bef-9970-e9db05b432c4)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/7c277e87-bcc5-4f2d-8f6d-596d5760fa95)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/2fd00e48-bff1-41bd-8ece-aad05d631cb5)
 
-Pain points we have are not seeing application progress and overcomplicated UI. A user need we found is assistance with interviews.
+# User Story: 
+As a **mobile app developer**, I want to be able to add, retrieve, update, and remove user, session, interview, and question data from the database.
 
-## Scenarios
+# App Data Management MVP
+* CRUD operations for user, session, interview, and question data. 
+* Database integration for database management.
+* Data relationships between entities. 
 
-can be seen [here](User Scenarios).
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/aed73ac2-bcce-435a-8c07-ae875502d982)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/98cdee67-240a-4da4-b8ef-194a98fd3755)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/986fb031-5233-4bfe-8258-c32086d174aa)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/d24c9ca4-d458-4612-801f-a67301d3b5d7)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/ddbf9739-cc63-4773-b561-ee51dd08cd23)
 
-## Story
 
-Stacy hopes to find a job that allows her to grow to a managerial roll. Although she doesn't know anyone that has an open position for her desired job. While she is searching for a job she find many fake job openings. She then discovers *Suit Career* where she can search for careers and practice interviews for the specific job to better her chances.
+
+
+
+
+
+
+
