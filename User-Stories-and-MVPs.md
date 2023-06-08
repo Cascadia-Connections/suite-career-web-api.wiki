@@ -31,6 +31,6 @@ API request for question with an ID of 5:
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/6f092ecb-fe2d-45c9-a10b-865f794e6854)
 
+API request for all interviews.
 
-
-![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/ddbf9739-cc63-4773-b561-ee51dd08cd23)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/78bfb53e-4955-446c-ba95-fc6f2aee5572)
