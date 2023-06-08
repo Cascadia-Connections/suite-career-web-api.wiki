@@ -1,7 +1,6 @@
 |Priority | Product Name        | Product Description |
 |:-------:|---------------------|---------------------|
-|    1.   | Edit Interviews & Questions | Modify questions and previously created interviews |
-|    2.   | Response Types     | Add additional response types (eg. audio, video) |
-|    3.   | Notes              | Add a place to store notes |
-|    4.   | Personal Prompts   | Add Personal Prompts to add diary notes |
-|    5.   | API tie-in         | Connect internal app database to external cloud database |
+|    1.   | Analytics Apps Views | Complete the Questions view, Users view, and Dashboard view |
+|    2.   | API Authentication | Authenticate incoming API requests |
+|    3.   | API Model Validation | Validate data from client and model state before processing |
+|    4.   | Analytics App User Authentication   | Implement identify verification and user login |
