@@ -11,7 +11,8 @@
 `GET https://api/suitecareerapi/{entity-name}s/{id}`
 
 **Example:**  
-<img width="1151" alt="Screen Shot 2023-06-05 at 9 18 28 PM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/66f5ff80-2430-4595-87a6-4d881845acd5">
+<img width="1104" alt="Screen Shot 2023-06-08 at 1 03 08 AM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/4b6437c4-52d9-418b-bcda-7316a4fb1d38">
+
 
 
 **Get All Sessions of a User by User ID:**  
