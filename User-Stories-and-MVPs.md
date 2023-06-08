@@ -16,10 +16,8 @@ As a **mobile app developer**, I want to be able to add, retrieve, update, and r
 * Database integration for database management.
 * Data relationships between entities. 
 
-![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/aed73ac2-bcce-435a-8c07-ae875502d982)
-![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/98cdee67-240a-4da4-b8ef-194a98fd3755)
-![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/986fb031-5233-4bfe-8258-c32086d174aa)
-![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/d24c9ca4-d458-4612-801f-a67301d3b5d7)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/6ceff9de-56d0-445d-b42d-16061269a16f)
+![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/6f092ecb-fe2d-45c9-a10b-865f794e6854)
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/ddbf9739-cc63-4773-b561-ee51dd08cd23)
 
 
