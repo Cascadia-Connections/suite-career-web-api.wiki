@@ -4,7 +4,6 @@
 - [User Stories and MVPs](User%20Stories%20and%20MVPs)
 - [Database Model](Database%20Model)
 - [Web App Architecture](https://github.com/Cascadia-Connections/suite-career-web-api/wiki/Web-App-Architecture)
-- [Code Architecture](Code%20Architecture)
 - [Product Backlog](Product%20Backlog)
 - [Future Considerations](Future%20Considerations)
 - [App-Icon](App%20Icon)
