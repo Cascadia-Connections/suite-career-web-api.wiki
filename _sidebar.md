@@ -6,6 +6,7 @@
 - [Web App Architecture](https://github.com/Cascadia-Connections/suite-career-web-api/wiki/Web-App-Architecture)
 - [Product Backlog](Product%20Backlog)
 - [App-Icon](App%20Icon)
+- [Entities](Entities)
 
 ## User Analytics App Design
 
