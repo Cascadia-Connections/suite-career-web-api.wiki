@@ -44,3 +44,13 @@ In the body, use JSON to assign properties to the entity.
 
 **Example:**  
 <img width="1152" alt="Screen Shot 2023-06-05 at 9 20 52 PM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/38f8c6af-db20-4094-94ca-70c4147105e2">
+
+## UPDATE Requests
+
+**Update an Existing Entity:**  
+`PUT https://api/suitecareerapi/{entity-name}/{id}`
+
+In the body, use JSON to describe properties that need to be changed. One property must be the id number of the entity being changed and must match the id number in the request.
+
+**Example:**  
+<img width="1104" alt="Screen Shot 2023-06-08 at 1 09 36 AM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/9e318f8d-47e4-4690-b593-b8ab191e4194">
