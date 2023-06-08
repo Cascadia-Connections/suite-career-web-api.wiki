@@ -1,4 +1,3 @@
-1. **Create**
-2. **Read**
-3. **Update**
-4. **Delete**
+**Get all Models**
+Get Requests are formatted like this: 
+`GET https://api/suitecareerapi/{model-name}`
