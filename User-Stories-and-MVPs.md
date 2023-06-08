@@ -27,7 +27,7 @@ API request for all sessions:
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/48b8ebaa-b8bc-49a0-abec-6169983d0f29)
 
-API request for question with an ID of 5:
+API request to update question with an ID of 5:
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/6f092ecb-fe2d-45c9-a10b-865f794e6854)
 
