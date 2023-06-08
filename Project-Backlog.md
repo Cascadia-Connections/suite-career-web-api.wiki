@@ -1,4 +1,4 @@
-|Priority | Product Name        | Product Description |
+|Priority | Name        | Description |
 |:-------:|---------------------|---------------------|
 |    1.   | Analytics Apps Views | Complete the Questions view, Users view, and Dashboard view |
 |    2.   | API Authentication | Authenticate incoming API requests |
