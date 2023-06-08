@@ -4,9 +4,6 @@
 - [User Stories and MVPs](User%20Stories%20and%20MVPs)
 - [User Scenarios](User%20Scenarios)
 - [Database Model](Database%20Model)
-
-## App Overview
-
 - [Web App Architecture](https://github.com/Cascadia-Connections/suite-career-web-api/wiki/Web-App-Architecture)
 - [Interview Prep MVP](Interview%20Prep%20MVP)
 - [Code Architecture](Code%20Architecture)
