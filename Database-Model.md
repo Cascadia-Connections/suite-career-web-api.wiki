@@ -1,1 +1,3 @@
 <img width="631" alt="Screen Shot 2023-06-06 at 2 48 06 PM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/e844d5f2-76de-4ab3-a8c4-8b71e9d7cd33">
+
+Notes: The database needs to be amended so that session properties are allowed to be nullable. The current form of the application will not work if they are. Also, the question model should be amended so that a question can belong to any interview (many-to-many relationship).
