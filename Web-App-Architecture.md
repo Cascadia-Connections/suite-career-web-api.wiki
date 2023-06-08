@@ -2,4 +2,5 @@
 
 As of 6/7/23
 
-![App Diagram](https://github.com/Cascadia-Connections/suite-career-web-api/assets/72099022/a88b998a-7f4d-4a97-bcbc-3cc6794a29d0)
+
+![SC API-Web App Architecture](https://github.com/Cascadia-Connections/suite-career-web-api/assets/72099022/a4443b4c-966c-401c-9e58-4c8dba338041)
