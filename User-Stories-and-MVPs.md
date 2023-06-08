@@ -7,11 +7,11 @@ The Dashboard displays general analytics about the app and gives a snapshot view
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/36d0d088-ee3e-4bef-9970-e9db05b432c4)
 
-The Users page shows details about the users of Suite Career including 
+The Users page shows details about the users of Suite Career including daily users, new users by country, education level, and employment status.
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/7c277e87-bcc5-4f2d-8f6d-596d5760fa95)
 
-
+The Sessions page provides a sortable and filterable data table of all the app's sessions.
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/2fd00e48-bff1-41bd-8ece-aad05d631cb5)
 
