@@ -15,11 +15,7 @@
 - [App Integrations](App%20Integrations)
 - [Future Considerations](Future%20Considerations)
 
-### App UI/UX Design
 
-- Figma Mockups [Lowest](https://www.figma.com/file/PT5tV8Unw5XYiDDcpDDdvg/The-Lowest-Fidelity?node-id=0%3A1&t=gvbm1uLTrX0mYuQg-1), [Low](https://www.figma.com/file/hpwzL4VIWlQg9wwQm41WRO/Low-Fidelity---Suite-Career?node-id=3587%3A6008&t=iHRSFTOAPYdc4WFz-1) & [High](https://www.figma.com/file/iYoK4mqlJYXx1epSwiHy6Q/High-Fidelity-Sprint-1--Suite-Career?node-id=52697%3A23854&t=q8aGIH0olgU6zR31-1)
-- [Screenshots](Screenshots)
-- [Color](Color)
 - [App-Icon](App%20Icon)
 
 ### User Analytics App Design
