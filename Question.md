@@ -1,6 +1,10 @@
-![Screenshot_2023-03-13_at_9.33.44_PM](uploads/1d808e13087b7abe951eec36b65f414e/Screenshot_2023-03-13_at_9.33.44_PM.png)
+<img width="239" alt="Screen Shot 2023-06-08 at 12 08 04 AM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/052c424d-13cb-4dd5-b3db-777e6d424440">
 
 Question Entity:
-- questionID - Primary Key, Auto Generated
-- questionText - String (actual question)
-- isChecked - Boolean - Used for tracking if question is checked or not value is never changed in database
+- QuestionID: Primary Key (Auto-generated)
+- QuestionContent: String (actual question)
+- InterviewId: Foreign Key (Which interview question belongs to)
+- UserGenerated: boolean (Whether the question was created by a user or not)
+- CreateDate: DateTime (When question was created)
+
+Note: all properties are nullable
