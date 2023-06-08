@@ -12,19 +12,8 @@ As a **product owner**, I want to see user, session, interview, and question ana
 As a **mobile app developer**, I want to be able to add, retrieve, update, and remove user, session, interview, and question data from the database.
 
 # App Data Management MVP
-* CRUD operations for user, session, interview, and question data. 
-* Database integration for database management.
-* Data relationships between entities. 
+* Implement CRUD operations for user, session, interview, and question data and provide a backend interface for the mobile app.
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/6ceff9de-56d0-445d-b42d-16061269a16f)
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/6f092ecb-fe2d-45c9-a10b-865f794e6854)
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/ddbf9739-cc63-4773-b561-ee51dd08cd23)
-
-
-
-
-
-
-
-
-
