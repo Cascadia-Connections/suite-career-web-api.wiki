@@ -1,6 +1,9 @@
 <img width="261" alt="Screen Shot 2023-06-08 at 12 07 42 AM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/ea412fe2-487f-435d-8038-d8b985f00f33">
+
+
 User Entity (all properties are nullable):
-  * UserId: Primary Key (auto-generated)
+
+* UserId: Primary Key (auto-generated)
 * Email: string (User's email)
 * Password: string (User's password)
 * FirstName: string (User's first name)
