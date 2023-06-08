@@ -2,7 +2,6 @@
 
 - [Home](home)
 - [User Stories and MVPs](User%20Stories%20and%20MVPs)
-- [SWOT Diagram](SWOT%20Diagram)
 - [User Scenarios](User%20Scenarios)
 - [Database Model](Database%20Model)
 
