@@ -9,7 +9,7 @@
 - [Future Considerations](Future%20Considerations)
 - [App-Icon](App%20Icon)
 
-### User Analytics App Design
+## User Analytics App Design
 
 - [Navigation Outline and Data Hotlist](https://github.com/Cascadia-Connections/suite-career-web-api/wiki/Navigation-Outline-and-Data-Hotlist)
 - [Initial Mockups (Screenshots)](/Cascadia-Connections/suite-career-web-api/wiki/Analytics-UI-Mockups)
