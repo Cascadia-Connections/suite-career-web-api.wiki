@@ -39,7 +39,8 @@
 ## POST Requests
 
 **Create a New Entity:**  
-`POST https://api/suitecareerapi/{entity-name}`  
+`POST https://api/suitecareerapi/{entity-name}`
+
 In the body, use JSON to assign properties to the entity.
 
 **Example:**  
