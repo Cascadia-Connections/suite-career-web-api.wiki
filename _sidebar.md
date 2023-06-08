@@ -8,7 +8,6 @@
 - [Interview Prep MVP](Interview%20Prep%20MVP)
 - [Code Architecture](Code%20Architecture)
 - [Product Backlog](Product%20Backlog)
-- [App Integrations](App%20Integrations)
 - [Future Considerations](Future%20Considerations)
 - [App-Icon](App%20Icon)
 
