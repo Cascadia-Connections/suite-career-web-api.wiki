@@ -19,7 +19,7 @@ The Sessions page provides a sortable and filterable data table of all the app's
 # User Story: 
 As a **mobile app developer**, I want to be able to add, retrieve, update, and remove user, session, interview, and question data from the Suite Career database.
 
-## **App Data Management MVP**: Implement CRUD operations for user, session, interview, and question data and provide a backend interface for the mobile app.
+## **App Data Management MVP**: Implement CRUD operations for user, session, interview, and question data and provide a backend interface for the mobile app. See the project's [API Functions](API%20Functions) page for more details.
 
 API request for all sessions:
 
