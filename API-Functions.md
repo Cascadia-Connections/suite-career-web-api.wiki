@@ -61,4 +61,4 @@ In the body, use JSON to describe properties that need to be changed. One proper
 `DELETE https://api/suitecareerapi/{entity-name}/{id}`
 
 **Example:**  
-<img width="1103" alt="Screen Shot 2023-06-08 at 1 12 10 AM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/538ed851-5467-47ec-97cb-a2f83fd01328">
+<img width="700" alt="Screen Shot 2023-06-08 at 1 12 10 AM" src="https://github.com/Cascadia-Connections/suite-career-web-api/assets/102691814/538ed851-5467-47ec-97cb-a2f83fd01328">
