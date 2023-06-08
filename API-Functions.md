@@ -1,4 +1,4 @@
-##GET Requests
+## GET Requests
 
 **Get All Instances of an Entity from the Database:**  
 `GET https://api/suitecareerapi/{entity-name}s`
