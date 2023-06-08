@@ -1,8 +1,7 @@
 # User Story:
 As a **product owner**, I want to see user, session, interview, and question analytics so I can better understand how to improve the app. 
 
-# Analytics MVP
-## View live analytics about sessions, questions, and users in one convenient app.
+# **Analytics MVP**: View live analytics about sessions, questions, and users in one convenient app.
 The Dashboard displays general analytics about the app and gives a snapshot view of the recent sessions and most popular interview questions:
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/36d0d088-ee3e-4bef-9970-e9db05b432c4)
@@ -20,8 +19,7 @@ The Sessions page provides a sortable and filterable data table of all the app's
 # User Story: 
 As a **mobile app developer**, I want to be able to add, retrieve, update, and remove user, session, interview, and question data from the database.
 
-# App Data Management MVP
-## Implement CRUD operations for user, session, interview, and question data and provide a backend interface for the mobile app.
+# **App Data Management MVP**: Implement CRUD operations for user, session, interview, and question data and provide a backend interface for the mobile app.
 
 API request for all sessions:
 
