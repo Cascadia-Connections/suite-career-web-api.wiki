@@ -3,11 +3,11 @@ As a **product owner**, I want to see user, session, interview, and question ana
 
 # Analytics MVP
 ## View live analytics about sessions, questions, and users in one convenient app.
-The Dashboard View displays general analytics about the app and gives a snapshot view of the recent sessions and most popular interview questions. 
+The Dashboard displays general analytics about the app and gives a snapshot view of the recent sessions and most popular interview questions. 
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/36d0d088-ee3e-4bef-9970-e9db05b432c4)
 
-
+The Users page shows details about the users of Suite Career including 
 
 ![image](https://github.com/Cascadia-Connections/suite-career-web-api/assets/70546776/7c277e87-bcc5-4f2d-8f6d-596d5760fa95)
 
