@@ -7,6 +7,7 @@
 - [Product Backlog](Product%20Backlog)
 - [App-Icon](App%20Icon)
 - [Entities](Entities)
+- [API Functions](API%20Functions)
 
 ## User Analytics App Design
 
